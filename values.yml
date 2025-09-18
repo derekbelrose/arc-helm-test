@@ -1,0 +1,10 @@
+---
+volumes:
+  - name: test-cert-bundle
+    configMap:
+      name: test-cert-bundle
+
+VolumeMounts:
+  - name: cert-bundle
+    mountPath: /etc/ssl/certs/ca-certificates.cer
+    readOnly: true

@@ -1,0 +1,14 @@
+# values.yaml
+---
+runnerGroup: "test-arc"
+template:
+  spec:
+    containers:
+      - name: runner
+        image: ghcr.io/derekbelrose/ubi-runner-test:latest
+        command: ["/runnertmp/run.sh"]
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+              - ALL
