@@ -5,6 +5,6 @@ volumes:
       name: test-cert-bundle
 
 VolumeMounts:
-  - name: cert-bundle
+  - name: test-cert-bundle
     mountPath: /etc/ssl/certs/ca-certificates.cer
     readOnly: true
